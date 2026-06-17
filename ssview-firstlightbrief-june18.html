@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SS View First Light Brief — Wednesday, 18 June 2026</title>
+
+  <!-- Open Graph / LinkedIn / WhatsApp preview -->
+  <meta property="og:type"        content="article" />
+  <meta property="og:title"       content="SS View First Light Brief — 18 June 2026" />
+  <meta property="og:description" content="Fed Day arrives. Kevin Warsh chairs his first FOMC today; Nifty holds at 23,990; Brent slips below $83; SEBI board Friday. Daily Indian capital markets brief by Sumedh Shah." />
+  <meta property="og:site_name"   content="SS View" />
+  <meta property="article:author" content="https://www.linkedin.com/in/sumedh-shah" />
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="SS View First Light Brief — 18 June 2026" />
+  <meta name="twitter:description" content="Fed Day arrives. Kevin Warsh chairs his first FOMC today; Nifty at 23,990; Brent below $83; SEBI board Friday. Indian markets brief by Sumedh Shah." />
+
+  <!-- General -->
+  <meta name="description" content="Fed Day arrives. Kevin Warsh chairs his first FOMC today; Nifty holds at 23,990; Brent slips below $83; SEBI board Friday. Daily Indian capital markets brief by Sumedh Shah, NISM Series XV Equity Research Analyst." />
+  <meta name="author" content="Sumedh Shah" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0B1F3A;
+      --navy-mid:   #132c50;
+      --gold:       #C9A84C;
+      --gold-light: #E8D5A3;
+      --cream:      #F7F5F0;
+      --warm-gray:  #E8E4DC;
+      --text:       #1a1a2e;
+      --muted:      #5a6475;
+      --red:        #9B1C1C;
+      --green:      #166534;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* ── MASTHEAD ── */
+    .masthead {
+      background: var(--navy);
+      padding: 0;
+    }
+    .masthead-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 48px 14px;
+      border-bottom: 1px solid rgba(201,168,76,0.25);
+    }
+    .brand-block { display: flex; align-items: baseline; gap: 12px; }
+    .brand-name {
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .brand-sep { color: rgba(201,168,76,0.4); font-size: 11px; }
+    .brand-tagline {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.05em;
+    }
+    .issue-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.08em;
+      text-align: right;
+    }
+    .masthead-hero {
+      padding: 36px 48px 32px;
+    }
+    .hero-eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero-title {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.2;
+      max-width: 680px;
+      margin-bottom: 14px;
+    }
+    .hero-deck {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 14px;
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.62);
+      max-width: 640px;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+    .hero-byline {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .hero-author {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 0.03em;
+    }
+    .hero-author strong { color: var(--gold-light); font-weight: 600; }
+    .gold-rule { width: 32px; height: 1px; background: var(--gold); opacity: 0.6; }
+
+    /* ── GOLD TICKER STRIP ── */
+    .ticker-strip {
+      background: var(--gold);
+      padding: 9px 48px;
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .ticker-item {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tick-label { font-weight: 400; opacity: 0.7; }
+    .tick-up   { color: #166534; }
+    .tick-down { color: #7f1d1d; }
+    .tick-neut { color: var(--navy); }
+
+    /* ── WRAPPER ── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── SECTION LABELS ── */
+    .section-eyebrow {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-eyebrow::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.3;
+    }
+
+    /* ── KEY INSIGHTS ── */
+    .insights-box {
+      background: var(--navy);
+      border-left: 3px solid var(--gold);
+      padding: 24px 28px;
+      margin-bottom: 40px;
+      border-radius: 2px;
+    }
+    .insights-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .insights-box ul { list-style: none; padding: 0; }
+    .insights-box > ul > li {
+      color: rgba(255,255,255,0.9);
+      font-size: 13.5px;
+      line-height: 1.55;
+      padding: 6px 0;
+      display: flex;
+      gap: 10px;
+    }
+    .insights-box > ul > li::before {
+      content: '—';
+      color: var(--gold);
+      flex-shrink: 0;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    .insights-box > ul > li ul {
+      margin-top: 6px;
+      padding-left: 4px;
+    }
+    .insights-box > ul > li ul li {
+      color: rgba(255,255,255,0.55);
+      font-size: 12.5px;
+      padding: 3px 0;
+      display: flex;
+      gap: 8px;
+    }
+    .insights-box > ul > li ul li::before {
+      content: '·';
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+    .insights-box > ul > li > div { flex: 1; }
+
+    /* ── METRIC CARDS ── */
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .metric-card {
+      background: #fff;
+      border: 1px solid var(--warm-gray);
+      border-top: 3px solid var(--gold);
+      padding: 20px 18px;
+    }
+    .metric-value {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+    .metric-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 8px;
+    }
+    .metric-context {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .up   { color: var(--green) !important; }
+    .down { color: var(--red)   !important; }
+
+    /* ── DATA TABLES ── */
+    .exhibit-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .exhibit-title {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      margin-bottom: 8px;
+    }
+    th {
+      background: var(--navy);
+      color: var(--gold);
+      padding: 8px 12px;
+      text-align: left;
+      font-weight: 500;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+    }
+    td {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--warm-gray);
+      color: var(--text);
+    }
+    tr:nth-child(even) td { background: var(--cream); }
+    .source-note {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 32px;
+    }
+    .td-up   { color: var(--green); font-weight: 500; }
+    .td-down { color: var(--red);   font-weight: 500; }
+
+    /* ── PROSE SECTIONS ── */
+    .section-block { margin-bottom: 44px; }
+    h2 {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+      margin-bottom: 14px;
+    }
+    h3 {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 22px 0 10px;
+    }
+    p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14.5px;
+      color: var(--text);
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+
+    /* ── SS VIEW TAKE BOX ── */
+    .ssview-take {
+      background: var(--navy);
+      padding: 22px 26px;
+      margin: 24px 0;
+      position: relative;
+      border-radius: 2px;
+    }
+    .ssview-take::before {
+      content: 'SS VIEW TAKE';
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 10px;
+    }
+    .ssview-take p {
+      color: rgba(255,255,255,0.88);
+      font-size: 13.5px;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .ssview-take p + p { margin-top: 10px; }
+
+    /* ── QUOTE / MANAGEMENT CHATTER ── */
+    .quote-block {
+      border-left: 3px solid var(--gold);
+      padding: 16px 22px;
+      margin: 22px 0;
+      background: #fff;
+    }
+    .quote-block blockquote {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 14px;
+      font-style: italic;
+      color: var(--navy);
+      line-height: 1.65;
+      margin-bottom: 10px;
+    }
+    .quote-attribution {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    /* ── EVENTS TIMELINE ── */
+    .events-list { list-style: none; padding: 0; }
+    .events-list li {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--warm-gray);
+    }
+    .event-date {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--gold);
+      min-width: 70px;
+      padding-top: 2px;
+    }
+    .event-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .event-desc em { color: var(--muted); font-style: normal; font-size: 12px; }
+
+    /* ── PERSONAL FINANCE BYTE ── */
+    .pf-box {
+      background: var(--warm-gray);
+      border-left: 3px solid var(--navy);
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    .pf-box .pf-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .pf-box p { font-size: 13.5px; margin: 0; }
+
+    /* ── CLOSING QUOTE ── */
+    .closing-quote {
+      border-top: 2px solid var(--gold);
+      padding-top: 28px;
+      margin-top: 52px;
+      text-align: center;
+    }
+    .closing-quote blockquote {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 16px;
+      font-style: italic;
+      color: var(--navy);
+      max-width: 560px;
+      margin: 0 auto 14px;
+      line-height: 1.65;
+    }
+    .closing-attrib {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+    }
+
+    /* ── AUTHOR CARD ── */
+    .author-card {
+      margin-top: 44px;
+      background: var(--navy);
+      padding: 26px 30px;
+      display: flex;
+      gap: 22px;
+      align-items: flex-start;
+      border-top: 2px solid var(--gold);
+    }
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--navy);
+      flex-shrink: 0;
+    }
+    .author-info { flex: 1; }
+    .author-name {
+      font-family: 'Libre Baskerville', serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+    .author-creds {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10.5px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    .author-bio {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12.5px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.6;
+    }
+    .author-contact {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: var(--gold-light);
+      margin-top: 8px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      border-top: 1px solid rgba(201,168,76,0.2);
+      padding: 20px 48px;
+      text-align: center;
+    }
+    .footer-note {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      color: rgba(255,255,255,0.3);
+      line-height: 1.6;
+    }
+    .footer-note a { color: var(--gold); text-decoration: none; }
+
+    /* ── DIVIDER ── */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(to right, var(--gold), transparent);
+      opacity: 0.4;
+      margin: 40px 0;
+    }
+
+    /* ── SHARE BAR ── */
+    .share-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11,31,58,0.97);
+      backdrop-filter: blur(8px);
+      padding: 10px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(201,168,76,0.2);
+    }
+    .share-bar-label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+    .share-buttons {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      transition: opacity 0.15s;
+    }
+    .share-btn:hover { opacity: 0.85; }
+    .share-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    .btn-linkedin  { background: #0A66C2; color: #fff; }
+    .btn-whatsapp  { background: #25D366; color: #fff; }
+    .btn-copy      { background: var(--gold); color: var(--navy); }
+    .btn-copy.copied { background: #166534; color: #fff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .share-bar { padding: 8px 16px; flex-wrap: wrap; gap: 8px; }
+      .share-bar-label { display: none; }
+      .masthead-top  { padding: 14px 20px; flex-direction: column; gap: 8px; align-items: flex-start; }
+      .masthead-hero { padding: 24px 20px 20px; }
+      .ticker-strip  { padding: 8px 20px; gap: 16px; }
+      .container     { padding: 28px 20px 60px; }
+      .metrics-row   { grid-template-columns: 1fr; gap: 12px; }
+      footer         { padding: 16px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── SHARE BAR ── -->
+<div class="share-bar">
+  <span class="share-bar-label">SS View First Light Brief · 18 Jun 2026</span>
+  <div class="share-buttons">
+
+    <!-- LinkedIn share -->
+    <a class="share-btn btn-linkedin"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fsumedh-shah"
+       target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.447 20.452H17.21v-5.569c0-1.328-.024-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.984V9h3.102v1.561h.044c.432-.818 1.487-1.681 3.061-1.681 3.27 0 3.874 2.152 3.874 4.951v6.62h-.618zM5.337 7.433a1.8 1.8 0 1 1 0-3.601 1.8 1.8 0 0 1 0 3.601zm1.553 13.019H3.784V9h3.106v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+      </svg>
+      Share on LinkedIn
+    </a>
+
+    <!-- WhatsApp share -->
+    <a class="share-btn btn-whatsapp"
+       href="https://wa.me/?text=SS%20View%20First%20Light%20Brief%20%E2%80%94%2018%20June%202026%0AFed%20Day%20arrives.%20Warsh%E2%80%99s%20first%20FOMC%2C%20Nifty%20at%2023%2C990%2C%20Brent%20below%20%2483%2C%20SEBI%20board%20Friday.%0ABy%20Sumedh%20Shah%20%7C%20linkedin.com%2Fin%2Fsumedh-shah"
+       target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+      </svg>
+      WhatsApp
+    </a>
+
+    <!-- Copy link -->
+    <button class="share-btn btn-copy" id="copyBtn" onclick="copyLink()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+      </svg>
+      <span id="copyLabel">Copy Link</span>
+    </button>
+
+  </div>
+</div>
+
+<!-- ── MASTHEAD ── -->
+<header class="masthead">
+  <div class="masthead-top">
+    <div class="brand-block">
+      <span class="brand-name">SS View</span>
+      <span class="brand-sep">|</span>
+      <span class="brand-tagline">Institutional-quality Indian capital markets research</span>
+    </div>
+    <div class="issue-meta">
+      First Light Brief · Vol. I, No. 1<br>
+      Wednesday, 18 June 2026
+    </div>
+  </div>
+  <div class="masthead-hero">
+    <div class="hero-eyebrow">First Light Brief · Markets Intelligence Brief</div>
+    <h1 class="hero-title">Fed Day Arrives — Warsh Steps Up, Dot Plot Steps Into Focus</h1>
+    <p class="hero-deck">Kevin Warsh chairs his first FOMC meeting today; the rate is almost certainly unchanged but the dot plot and his hawkish first press conference could reprice global rate expectations — and India's RBI cycle with it.</p>
+    <div class="hero-byline">
+      <div class="gold-rule"></div>
+      <span class="hero-author">By <strong>Sumedh Shah</strong> · MBA Finance (NALSAR) · NISM Series XV Equity Research Analyst</span>
+    </div>
+  </div>
+</header>
+
+<!-- ── TICKER STRIP ── -->
+<div class="ticker-strip">
+  <div class="ticker-item"><span class="tick-label">NIFTY 50</span> 23,990 <span class="tick-up">▲ 0.57%</span></div>
+  <div class="ticker-item"><span class="tick-label">SENSEX</span> 76,824 <span class="tick-up">▲ 0.73%</span></div>
+  <div class="ticker-item"><span class="tick-label">INDIA VIX</span> 12.89 <span class="tick-down">▼ 5.27%</span></div>
+  <div class="ticker-item"><span class="tick-label">BRENT</span> $82.40 <span class="tick-down">▼ 0.74%</span></div>
+  <div class="ticker-item"><span class="tick-label">USD/INR</span> ₹94.51 <span class="tick-up">▲ Rupee firms</span></div>
+  <div class="ticker-item"><span class="tick-label">GOLD</span> $4,310+ <span class="tick-up">▲ Elevated</span></div>
+</div>
+
+<!-- ── BODY ── -->
+<div class="container">
+
+  <!-- KEY INSIGHTS -->
+  <div class="insights-box">
+    <div class="insights-title">Key Insights — Wednesday, 18 June 2026</div>
+    <ul>
+      <li>
+        <div>
+          The Fed announces its rate decision today at 2:00 PM ET (11:30 PM IST) — the rate itself is a near-certain hold at 3.50–3.75%
+          <ul>
+            <li>This is Kevin Warsh's first FOMC meeting as Fed Chair — confirmed by Senate 54-45 on May 13, the most divisive Fed confirmation in history</li>
+            <li>Markets will dissect the updated dot plot and Warsh's 2:30 PM ET press conference for signals on September and December hikes</li>
+            <li>CME FedWatch shows ~70% probability of at least one hike by end-2026, sharply up from near-zero at start of year</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div>
+          Indian equities continued their relief rally on Tuesday — Nifty closed at 23,990, Sensex at 76,824
+          <ul>
+            <li>Brent crude slipped below $83, now at ~$82.40, as US-Iran peace deal optimism extends</li>
+            <li>Realty gained for the third consecutive session; VIX fell 5.27% to 12.89</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div>
+          SEBI board meets on Friday June 19 — three major decisions expected
+          <ul>
+            <li>GARUDA mechanism: AIF scheme launch timelines to be cut from 30 to 10 working days</li>
+            <li>Open-market share buybacks via exchanges may return after tax-related concerns were resolved</li>
+            <li>Intraday borrowing rules for mutual funds may be eased</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div>
+          Japan's 10-year JGB yield is at multi-decade highs (~2.7%) — BoJ widely expected to hike to 1.0%
+          <ul>
+            <li>Japanese carry unwind is a latent risk; global bond yields could reprice if BoJ turns aggressive</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div>
+          US-India bilateral trade talks scheduled June 23-24 in New Delhi; USTR Jamieson Greer arrives June 22
+          <ul>
+            <li>Agenda covers goods, non-tariff measures, and economic security alignment</li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- MARKET SNAPSHOT -->
+  <div class="section-eyebrow">Market Snapshot</div>
+  <div class="metrics-row">
+    <div class="metric-card">
+      <div class="metric-label">Nifty 50 · Tue Close</div>
+      <div class="metric-value">23,990</div>
+      <div class="metric-context up">+136 pts (+0.57%) · Third day of gains · Tested 24,050 intraday before giving back some</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-label">Brent Crude · Aug Contract</div>
+      <div class="metric-value">$82.40</div>
+      <div class="metric-context down">Slips below $83 · Extended decline on US-Iran peace optimism · Lowest since Feb 2026</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-label">India VIX · Tue Close</div>
+      <div class="metric-value">12.89</div>
+      <div class="metric-context down">↓ 5.27% · Fear gauge has shed ~25% from conflict-era highs · Complacency watch warranted</div>
+    </div>
+  </div>
+
+  <!-- EQUITIES TABLE -->
+  <div class="section-block">
+    <div class="section-eyebrow">Equities</div>
+    <div class="exhibit-label">Exhibit 1</div>
+    <div class="exhibit-title">Indian indices, Tuesday 16 June 2026 close</div>
+    <table>
+      <thead><tr><th>Index</th><th>Level</th><th>Change</th><th>% Change</th></tr></thead>
+      <tbody>
+        <tr><td>Nifty 50</td><td>23,990.00</td><td class="td-up">+136.10</td><td class="td-up">+0.57%</td></tr>
+        <tr><td>BSE Sensex</td><td>76,824.33</td><td class="td-up">+560.00</td><td class="td-up">+0.73%</td></tr>
+        <tr><td>India VIX</td><td>12.89</td><td class="td-down">−0.72</td><td class="td-down">−5.27%</td></tr>
+        <tr><td>Nifty Bank</td><td>~52,800</td><td class="td-up">↑ ~0.6%</td><td class="td-up">Est.</td></tr>
+        <tr><td>Nifty Realty</td><td>~1,050+</td><td class="td-up">3rd day of gains</td><td class="td-up">Sector outperformer</td></tr>
+      </tbody>
+    </table>
+    <div class="source-note">Sources: ICICI Direct, 5paisa — Tuesday 16 June 2026 close. Nifty Bank and Realty are approximate estimates.</div>
+  </div>
+
+  <!-- GLOBAL TABLE -->
+  <div class="section-block">
+    <div class="exhibit-label">Exhibit 2</div>
+    <div class="exhibit-title">Global markets and commodities</div>
+    <table>
+      <thead><tr><th>Asset</th><th>Level</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>Dow Jones</td><td>51,705.57</td><td class="td-up">+0.94% (16 Jun)</td></tr>
+        <tr><td>Brent Crude, Aug contract</td><td>$82.40 / bbl</td><td class="td-down">Below $83 · Lowest since Feb</td></tr>
+        <tr><td>Gold</td><td>$4,310+ / oz</td><td class="td-up">Holding multi-session highs</td></tr>
+        <tr><td>USD/INR</td><td>₹94.51</td><td class="td-up">Rupee firming · ~25p stronger than Mon</td></tr>
+        <tr><td>India 10-yr yield</td><td>~6.84%</td><td>Easing with crude relief</td></tr>
+        <tr><td>Japan 10-yr JGB</td><td>~2.70%</td><td class="td-down">Multi-decade high · Carry risk</td></tr>
+        <tr><td>US Fed Funds Target</td><td>3.50–3.75%</td><td>Decision at 2 PM ET today</td></tr>
+      </tbody>
+    </table>
+    <div class="source-note">Sources: ICICI Direct, Trading Economics, StockTitan, FinanceCalendar — as of 17 June 2026 pre-market.</div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- LEAD STORY: FED -->
+  <div class="section-block">
+    <div class="section-eyebrow">Lead Story</div>
+    <h2>Kevin Warsh's First FOMC: Rate Hold Is Certain — What Comes After, Isn't</h2>
+    <p>The Federal Open Market Committee wraps its two-day June 16-17 meeting today, releasing its decision at 2:00 PM ET (11:30 PM IST). The outcome on the rate itself is as close to certain as markets get: CME FedWatch shows a 97% probability of a hold at 3.50–3.75%. The target range has been unchanged since December 10, 2025, surviving four consecutive meetings on that plateau.</p>
+    <p>What is not certain is the message around the hold. Kevin Warsh — confirmed by the Senate 54-45 on May 13 in the most divisive Federal Reserve confirmation in history, and sworn in on May 22 — chairs today's meeting for the first time. A former Fed governor from 2006 to 2011, Warsh has been a long-standing critic of the Fed's post-2008 balance sheet expansion and is regarded as structurally more hawkish than his predecessor Jerome Powell.</p>
+    <p>Three things will dominate market interpretation after 2 PM ET: the updated dot plot (revealing where policymakers expect rates to go through end-2026 and beyond), any shift in the policy statement's language from "easing bias" toward "neutral" or even "tightening bias," and Warsh's inaugural press conference at 2:30 PM ET. The probability of at least one rate hike by year-end 2026 has already climbed to approximately 70% per CME FedWatch, up from near-zero at the start of the year.</p>
+
+    <div class="ssview-take">
+      <p>For India, the Fed meeting matters less as an event than as a trend setter. If the dot plot skews hawkish — projecting a September or December hike — it compresses the RBI's room to cut further. The RBI has been managing a delicate balance: domestic CPI at 3.93% gives it cover, but WPI at 9.68% (a series high) and household inflation expectations at 9.3% tell a different story. A hawkish Warsh signals that the US dollar strengthens, emerging market capital faces headwinds, and the rupee comes back under pressure just as it was recovering from the crude shock.</p>
+      <p>The immediate India play is to watch USD/INR post-FOMC. If Warsh delivers anything more hawkish than a bland neutral statement, the rupee's current strength (~₹94.51) could reverse quickly. For equity markets, a hawkish surprise typically hurts IT (rupee appreciation hedge thesis weakens), FMCG (dollar-cost imports rise), and financials (FPI outflows accelerate). Defensives and exporters would benefit. Stay nimble around tonight's 11:30 PM IST announcement.</p>
+    </div>
+
+    <h3>What the dot plot is trying to tell you</h3>
+    <p>The Summary of Economic Projections, colloquially called the dot plot, is released at quarterly meetings — and June is one of them. Each FOMC participant marks where they expect the fed funds rate to be at year-end 2024, 2025, 2026, and beyond. The March 2026 projections showed a median expectation of no cuts in 2026. If June's dots shift that median to one hike, the market will be forced to reprice aggressively. The bond market, equity volatility, and EM currency baskets all move together when the dot plot surprises.</p>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- MACRO VIEW: CRUDE + INDIA -->
+  <div class="section-block">
+    <div class="section-eyebrow">India Macro</div>
+    <h2>Crude Extends Its Slide — Relief Is Real, But Durability Is the Question</h2>
+    <p>Brent crude has now slipped below $83 per barrel and is trading near $82.40, its lowest level since February 2026. The move follows Monday's 5% drop triggered by the US-Iran peace announcement, now consolidating as markets digest the practicalities of Hormuz reopening.</p>
+    <p>The magnitude of what crude relief means for India cannot be overstated. India imports approximately 80-90% of its crude requirements. During the four-month West Asia conflict, WPI inflation rose to 9.68% (a series high) in May, driven by crude petroleum and natural gas inflation running at 61.5% year-on-year. Every $10 per barrel decline in crude reduces India's annual import bill by approximately $15-17 billion at current consumption levels — a meaningful positive for the current account, rupee, and fiscal headroom.</p>
+    <p>The trade deficit widened to $28.2 billion in May as imports (up 20.6% YoY to $73.4 billion) outran exports (up 18% to $45.2 billion), with crude costs as the primary driver. If Brent settles in the $78-82 range through Q2 FY27, India's external account picture improves materially. April's current account surplus of $4.7 billion (vs. a $4.8 billion deficit in April 2025) showed how quickly the balance can swing once energy costs moderate.</p>
+
+    <div class="ssview-take">
+      <p>The crude trade is not clean, and the market knows it. The US has drawn down approximately 66 million barrels from its Strategic Petroleum Reserve since late March. Global inventory levels at major hubs remain stressed. The peace deal must survive political ratification, sanctions must actually lift (potentially within 30 days post-signing), and Iranian oil must physically re-enter markets before WPI feels sustained relief. ICRA analysts expect lower global energy prices to bring WPI down in coming months — but the base case assumes the deal holds.</p>
+      <p>From a sector lens, the beneficiaries of sustained crude softness are clear: paint companies (raw material cost deflation), aviation (ATF pricing), NBFCs and consumer discretionary (household savings freed from fuel), and auto OEMs (both direct margin improvement and consumer demand recovery). The risk sectors are oil PSUs: ONGC, Oil India, and IOCL face earnings compression as realization prices fall. Monitor the spread between crude and petrochemical product prices — if refining margins compress alongside crude, OMC earnings suffer even without a tariff shock.</p>
+    </div>
+
+    <div class="exhibit-label">Exhibit 3</div>
+    <div class="exhibit-title">India macro indicators at a glance</div>
+    <table>
+      <thead><tr><th>Indicator</th><th>Latest</th><th>Prior</th></tr></thead>
+      <tbody>
+        <tr><td>WPI inflation, May 2026</td><td class="td-down">9.68% (series high)</td><td>8.26% (Apr)</td></tr>
+        <tr><td>Retail CPI, May 2026</td><td class="td-up">3.93%</td><td>Below RBI 4% target</td></tr>
+        <tr><td>Household inflation perception</td><td class="td-down">7.76%</td><td>—</td></tr>
+        <tr><td>3-month inflation expectations</td><td class="td-down">9.30%</td><td>—</td></tr>
+        <tr><td>Merchandise exports, May</td><td class="td-up">$45.2 bn (+18% YoY)</td><td>Engineering, pharma, electronics</td></tr>
+        <tr><td>Merchandise imports, May</td><td class="td-down">$73.4 bn (+20.6% YoY)</td><td>Crude-led</td></tr>
+        <tr><td>Trade deficit, May 2026</td><td class="td-down">$28.2 bn</td><td>Widened</td></tr>
+        <tr><td>Current account, Apr 2026</td><td class="td-up">+$4.7 bn surplus</td><td>−$4.8 bn deficit (Apr 2025)</td></tr>
+        <tr><td>FPI flows, Apr 2026</td><td class="td-down">−$8.7 bn outflows</td><td>Offset CA surplus</td></tr>
+        <tr><td>Brent crude, Aug contract</td><td>~$82.40 / bbl</td><td>$83.01 Mon close</td></tr>
+      </tbody>
+    </table>
+    <div class="source-note">Sources: Mint 16 June 2026; Zerodha Aftermarket Report; HDFCSky 16 June 2026.</div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- SEBI WATCH -->
+  <div class="section-block">
+    <div class="section-eyebrow">SEBI Watch</div>
+    <h2>SEBI Board Meeting Friday — Three Structural Changes on the Table</h2>
+    <p>SEBI's board convenes on Friday, June 19 — one of the most consequential near-term regulatory events for Indian capital markets. Three agenda items stand out.</p>
+    <h3>1. GARUDA mechanism — faster AIF launches</h3>
+    <p>The GARUDA mechanism, if approved, would reduce Alternative Investment Fund scheme launch timelines from 30 working days to 10 working days. India's AIF industry has grown to 1,849 funds as of March 2026. A compressed launch window reduces regulatory latency for fund managers running time-sensitive strategies and signals SEBI's intent to compete with Singapore and Mauritius as an AIF domicile.</p>
+    <h3>2. Open-market buybacks via exchanges — returning after tax reforms</h3>
+    <p>SEBI may restore the mechanism allowing companies to buy back shares through stock exchange order books, a route that was historically popular before tax treatment concerns emerged. Resolution of those concerns now reopens the path. If reinstated, this increases the toolkit for capital-efficient companies with surplus cash — a positive for shareholder return signals.</p>
+    <h3>3. Intraday MF borrowing limits</h3>
+    <p>The third agenda item concerns potential easing of intraday borrowing rules for mutual funds. This affects liquidity management infrastructure for fund houses rather than end investors directly, but has downstream implications for debt fund NAV stability and settlement mechanics.</p>
+
+    <div class="ssview-take">
+      <p>The GARUDA mechanism is the most structurally significant of the three. A 10-working-day AIF launch window positions India closer to global alternative investment norms and could attract offshore fund managers who currently book AIF structures in Singapore or GIFT City but domicile operations elsewhere. With SEBI's broader push on GIFT IFSC and cross-border fund registration under the SRA route, this is part of a coherent multi-year liberalisation story. For SEBI-registered Research Analysts and investment advisors, a more active AIF market means more coverage opportunities and a richer primary research universe.</p>
+    </div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- GLOBAL PULSE -->
+  <div class="section-block">
+    <div class="section-eyebrow">Global Pulse</div>
+    <h2>Japan's Bond Yields Are a Latent Fault Line — Don't Look Away</h2>
+    <p>Japanese Government Bond yields have risen to multi-decade highs, with the 10-year benchmark trading around 2.7%. The Bank of Japan is widely expected to raise its policy rate to 1.0% at its upcoming meeting. While this appears modest in absolute terms, the significance lies in what Japanese investors do next.</p>
+    <p>Japan is one of the world's largest overseas investors — Japanese institutional money has long been parked in US Treasuries and European bonds in search of yield unavailable domestically. As JGB yields rise and the Japan-US rate differential narrows, Japanese investors face reduced incentive to remain exposed to US bonds, and stronger incentive to repatriate. Any meaningful repatriation would push US Treasury yields higher, tighten global financial conditions, and amplify the impact of whatever Warsh says today.</p>
+
+    <div class="quote-block">
+      <blockquote>"Inventories at global hubs are near 'unheard-of' levels. Even with the Strait reopening, it may take months for markets to fully normalise, keeping near-term prices range-bound at $80 to $90 per barrel."</blockquote>
+      <div class="quote-attribution">Oil executives at Chevron and Exxon — as reported by WSJ via Mint, 16 June 2026</div>
+    </div>
+
+    <div class="ssview-take">
+      <p>The Japan risk is underpriced in most India market conversations. If BoJ moves more aggressively than the 1.0% base case — or even if 1.0% is priced in and BoJ signals further hikes — the carry trade unwind accelerates. This matters for India because EM capital flows are correlated: a global risk-off triggered by JGB-driven bond volatility hits FPI flows into India equities and debt. The FPI outflow in April was already $8.7 billion during a period of geopolitical uncertainty. A BoJ-driven second round of outflows, coinciding with a hawkish Warsh, would test the rupee's resilience meaningfully.</p>
+    </div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- CORPORATE DIGEST -->
+  <div class="section-block">
+    <div class="section-eyebrow">Corporate &amp; Deals Digest</div>
+    <h2>Razorpay Files Confidentially for ~$600mn IPO</h2>
+    <p>Razorpay, the Bengaluru-based fintech backed by Y Combinator and Lightspeed, has filed draft papers confidentially for an initial public offering targeting approximately $600 million. The company is targeting a market debut by end of 2026. A Razorpay listing would be one of the largest Indian fintech IPOs and would raise the bar for private fintech valuations more broadly.</p>
+    <h3>Sarvam closes $234mn Series B first tranche at $1.5bn valuation</h3>
+    <p>India's sovereign AI startup Sarvam completed the first close of its Series B, led by HCL Technologies with a $150 million commitment for a 10.46% stake. Sarvam's next frontier AI model will target agentic, coding, and cybersecurity applications — areas with direct enterprise monetisation potential. The $1.5 billion valuation makes Sarvam one of India's most valuable AI-native startups.</p>
+    <h3>GIC Re OFS: Government raises ~₹3,090 crore</h3>
+    <p>The government is selling up to 5% in General Insurance Corporation of India via an offer-for-sale at a floor price of ₹352 per share — approximately 10% below Monday's closing price. The sale is aimed at meeting SEBI's minimum public shareholding norms and contributes to the FY27 disinvestment pipeline.</p>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- PERSONAL FINANCE BYTE -->
+  <div class="pf-box">
+    <div class="pf-label">Personal Finance Byte</div>
+    <p><strong>FCNR(B) deposits are now yielding more than US CDs — and NRIs can take note.</strong> Banks have raised FCNR(B) deposit rates to 5.75%–7.1% for three-to-five-year tenures under the RBI's special swap facility. Comparable US certificates of deposit are yielding approximately 3.5%–4.0%. For NRIs holding USD savings, a three-to-five-year FCNR(B) deposit denominated in USD — locked in at current exchange rates near ₹94.51 — could yield meaningfully higher than domestic US alternatives, with the added benefit of full repatriability. Currency risk remains the key variable.</p>
+  </div>
+
+  <!-- UPCOMING EVENTS -->
+  <div class="section-block">
+    <div class="section-eyebrow">Upcoming Events</div>
+    <h2>Calendar to Watch</h2>
+    <ul class="events-list">
+      <li>
+        <div class="event-date">Today</div>
+        <div class="event-desc">
+          <strong>FOMC Rate Decision</strong> — 2:00 PM ET (11:30 PM IST). Kevin Warsh's first press conference at 2:30 PM ET. Dot plot released.
+          <br><em>Rate hold near-certain; hawkish dot plot the real risk.</em>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">17–18 Jun</div>
+        <div class="event-desc">
+          <strong>Bank of Japan meeting</strong> — Policy rate decision expected. Widely expected to hike to 1.0%.
+          <br><em>Watch for JGB yield reaction and yen carry implications.</em>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">19 Jun</div>
+        <div class="event-desc">
+          <strong>SEBI Board Meeting</strong> — GARUDA mechanism, open-market buybacks, MF borrowing rules.
+          <br><em>High probability of at least two approvals out of three agenda items.</em>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">20 Jun</div>
+        <div class="event-desc">
+          <strong>US-Iran Peace Deal Signing</strong> — Switzerland ceremony expected.
+          <br><em>If confirmed, Brent could fall further toward $78–80/bbl range near-term.</em>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">22 Jun</div>
+        <div class="event-desc">
+          <strong>USTR Jamieson Greer arrives in India</strong> — Meetings with Commerce Minister Piyush Goyal on 23-24 Jun.
+          <br><em>First tranche of India-US Bilateral Trade Agreement negotiations.</em>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">21 Jul</div>
+        <div class="event-desc">
+          <strong>NATO Summit, Ankara</strong>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">24 Jul</div>
+        <div class="event-desc">
+          <strong>KG-D6 Conciliation Hearing</strong>
+        </div>
+      </li>
+      <li>
+        <div class="event-date">31 Jul</div>
+        <div class="event-desc">
+          <strong>US Tariffs Lapse</strong> — Tariff relief window closes.
+        </div>
+      </li>
+      <li>
+        <div class="event-date">30 Sep</div>
+        <div class="event-desc">
+          <strong>Bajaj Finserv AGM / RBI ECB Swap Window</strong>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- THREE THINGS TO WATCH -->
+  <div class="section-block">
+    <div class="section-eyebrow">SS View Framework</div>
+    <h2>Three Variables That Will Determine the Next 30 Days</h2>
+    <p>Indian markets are sitting at an inflection between durable recovery and a fade. Three things will decide which way the next 30 days break:</p>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin: 18px 0;">
+      <div style="background:#fff; border:1px solid var(--warm-gray); border-top:3px solid var(--gold); padding:18px 16px;">
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.15em; color:var(--gold); margin-bottom:8px; text-transform:uppercase;">01 · Fed Signal</div>
+        <div style="font-family:'DM Sans',sans-serif; font-size:13px; color:var(--text); line-height:1.6;">Does Warsh signal a September hike? A hawkish dot plot reprices EM outflow risk, BoJ follows through, and the rupee faces pressure that partially reverses the crude tailwind for India.</div>
+      </div>
+      <div style="background:#fff; border:1px solid var(--warm-gray); border-top:3px solid var(--gold); padding:18px 16px;">
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.15em; color:var(--gold); margin-bottom:8px; text-transform:uppercase;">02 · Iran Deal Hold</div>
+        <div style="font-family:'DM Sans',sans-serif; font-size:13px; color:var(--text); line-height:1.6;">Does the peace deal survive the signing ceremony and sanctions lift within 30 days? Iranian oil re-entering markets sustainably is the only way WPI gets meaningful relief before Q3.</div>
+      </div>
+      <div style="background:#fff; border:1px solid var(--warm-gray); border-top:3px solid var(--gold); padding:18px 16px;">
+        <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:.15em; color:var(--gold); margin-bottom:8px; text-transform:uppercase;">03 · Monsoon Track</div>
+        <div style="font-family:'DM Sans',sans-serif; font-size:13px; color:var(--text); line-height:1.6;">IMD's June forecast and actual monsoon progress through July will anchor food inflation and rural demand expectations. An above-normal monsoon amplifies every other positive; a deficit reverses it.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gold-divider"></div>
+
+  <!-- CLOSING QUOTE -->
+  <div class="closing-quote">
+    <blockquote>"Risk comes from not knowing what you are doing."</blockquote>
+    <div class="closing-attrib">— Warren Buffett</div>
+    <p style="font-family:'DM Sans',sans-serif; font-size:12px; color:var(--muted); margin-top:20px; line-height:1.6; max-width:520px; margin-left:auto; margin-right:auto;">Compiled from: Mint (16 June 2026) · Zerodha Aftermarket Report · ICICI Direct · StockTitan · FinanceCalendar · HDFCSky · 5paisa · Polymarket. Market data reflects Tuesday 16 June 2026 close unless noted. For informational purposes only. Not investment advice. NISM Series XV certification held by author.</p>
+  </div>
+
+  <!-- AUTHOR CARD -->
+  <div class="author-card">
+    <div class="author-avatar">SS</div>
+    <div class="author-info">
+      <div class="author-name">
+        <a href="https://www.linkedin.com/in/sumedh-shah" target="_blank" rel="noopener"
+           style="color:#fff; text-decoration:none;">Sumedh Shah ↗</a>
+      </div>
+      <div class="author-creds">MBA Finance & Operations · NALSAR 2025 · NISM Series XV Equity Research Analyst</div>
+      <div class="author-bio">Sumedh Shah publishes institutional-quality equity research through SS View, covering Indian capital markets, SEBI regulatory developments, and sector-level valuation analysis. He currently works in Commercial Banking at Wells Fargo, handling multi-jurisdictional lending documentation across NAM, EMEA, APAC, and Canada, and is actively covering Indian equity names across the DCF and EV/EBITDA framework.</div>
+      <div class="author-contact">
+        <a href="https://www.linkedin.com/in/sumedh-shah" target="_blank" rel="noopener"
+           style="color:var(--gold-light); text-decoration:none; font-family:'IBM Plex Mono',monospace; font-size:11px;">
+          linkedin.com/in/sumedh-shah
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-note">
+    <strong style="color:var(--gold);">SS View</strong> — Independent Equity Research &amp; Capital Markets Analysis<br>
+    First Light Brief, Vol. I, No. 1 · Wednesday, 18 June 2026<br>
+    This brief is for informational purposes only and does not constitute investment advice or a recommendation to buy or sell any security.<br>
+    Research produced under NISM Series XV (SEBI Equity Research Analyst) framework.
+    Connect with the author: <a href="https://www.linkedin.com/in/sumedh-shah" target="_blank" rel="noopener">linkedin.com/in/sumedh-shah</a>
+  </p>
+</footer>
+
+<script>
+  function copyLink() {
+    const url = 'https://www.linkedin.com/in/sumedh-shah';
+    navigator.clipboard.writeText(url).then(() => {
+      const btn = document.getElementById('copyBtn');
+      const lbl = document.getElementById('copyLabel');
+      btn.classList.add('copied');
+      lbl.textContent = 'Copied!';
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        lbl.textContent = 'Copy Link';
+      }, 2000);
+    });
+  }
+</script>
+
+</body>
+</html>
